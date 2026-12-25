@@ -1,0 +1,41 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Dados brutos, tratados e banco local (arquivos pesados / gerados em execucao)
+dados_brutos/
+dados_tratados/
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Artefatos de modelos e historico de retreinamento
+models/*.joblib
+models/*.parquet
+models/historico/
+
+# Relatorios temporarios e saidas locais
+relatorios/
+
+# Configuracoes locais / variaveis de ambiente
+.env
+.env.local
+
+# IDEs e editores
+.vscode/
+.idea/
+
+# macOS / Sistema operacional
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
